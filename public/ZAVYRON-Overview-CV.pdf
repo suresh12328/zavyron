@@ -1,0 +1,38 @@
+%PDF-1.4
+1 0 obj << /Type /Catalog /Pages 2 0 R >> endobj
+2 0 obj << /Type /Pages /Kids [3 0 R] /Count 1 >> endobj
+3 0 obj << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >> endobj
+4 0 obj << /Length 885 >>
+stream
+BT
+/F1 20 Tf 54 740 Td (ZAVYRON - Technology Overview & CV Template) Tj
+/F1 11 Tf 0 -28 Td (Tagline: INNOVATE | BUILD | SECURE) Tj
+0 -18 Td (Philosophy: Technology for a Better Tomorrow.) Tj
+0 -30 Td (Core Focus Areas:) Tj
+0 -18 Td (- Artificial Intelligence & Machine Learning) Tj
+0 -16 Td (- Cyber Security & Ethical Defensive Education) Tj
+0 -16 Td (- Web Development & UI/UX Engineering) Tj
+0 -16 Td (- Cloud Computing & Deployment Solutions) Tj
+0 -16 Td (- IT Solutions & Software Engineering) Tj
+0 -30 Td (Technical Stack:) Tj
+0 -18 Td (Frontend: HTML, CSS, JavaScript, React, TypeScript) Tj
+0 -16 Td (Programming: C, C++, Python | Backend: Node.js, REST APIs) Tj
+0 -16 Td (Database: PostgreSQL, Supabase | Security: Linux, Networking, OWASP) Tj
+0 -30 Td (Note: Replace public/ZAVYRON-Overview-CV.pdf with your personalized PDF.) Tj
+0 -16 Td (Contact: contact@zavyron.tech) Tj
+ET
+endstream
+endobj
+5 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >> endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000001177 00000 n 
+trailer << /Size 6 /Root 1 0 R >>
+startxref
+1247
+%%EOF
